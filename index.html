@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLAY IT! CINEMA</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css"> 
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark shadow-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand logo-text" href="#"><i class="bi bi-film"></i> PLAY IT! CINEMA</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="#menu-section">Menu</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="#merch-section">Merchandise</a>
+                </li>
+                
+                <li class="nav-item me-3">
+                    <button type="button" class="btn btn-sm btn-link nav-link text-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
+                        Contact
+                    </button>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="https://www.tgv.com.my/" target="_blank" class="btn btn-primary custom-btn btn-sm"
+                       data-bs-toggle="popover" data-bs-trigger="hover" data-bs-placement="bottom"
+                       title="External Link" data-bs-content="View showtimes and book seats.">
+                       Visit Cinema Site <i class="bi bi-box-arrow-up-right"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <div class="container text-center my-4">
+        <button type="button" class="btn btn-lg custom-btn" data-bs-toggle="modal" data-bs-target="#contactModal">
+            <i class="bi bi-chat-dots"></i> Contact Us
+        </button>
+    </div>
+
+    <div id="movieCarousel" class="carousel slide container mb-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#movieCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#movieCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        </div>
+        <div class="carousel-inner rounded-3 shadow-lg">
+            <div class="carousel-item active">
+                <img src="images/Wicked-poster.jpg" class="d-block w-100" alt="Wicked Part 1 Banner" style="height: 350px; object-fit: cover;"> 
+                <div class="carousel-caption d-none d-md-block bg-dark opacity-75 rounded">
+                    <h5 class="logo-text">WICKED: PART 1</h5>
+                    <p>Opening November 20th, 2024!</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/WhatsApp Image 2025-11-07 at 22.16.16_63677c21.jpg" class="d-block w-100" alt="Wicked For Good Banner" style="height: 350px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark opacity-75 rounded">
+                    <h5 class="logo-text">WICKED: FOR GOOD</h5>
+                    <p>The epic conclusion, coming 2025.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#movieCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#movieCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <main class="container my-5">
+        
+        <ul class="nav nav-pills nav-fill mb-4" id="movieTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="tron-tab" data-bs-toggle="pill" data-bs-target="#tron-details" type="button" role="tab" aria-controls="tron-details" aria-selected="true">WICKED: PART 1</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="predator-tab" data-bs-toggle="pill" data-bs-target="#predator-details" type="button" role="tab" aria-controls="predator-details" aria-selected="false">WICKED: FOR GOOD</button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="movieTabsContent">
+            
+            <div class="tab-pane fade show active" id="tron-details" role="tabpanel" aria-labelledby="tron-tab">
+                <section class="row">
+                    <div class="col-md-4">
+                        <img src="images/6208736824415864549.jpg" alt="WICKED: PART 1 Poster" class="img-fluid rounded-3 shadow-lg">
+                        <aside class="mt-4 p-3 border rounded bg-dark text-white">
+                            <h5 class="text-warning">WICKED INFO</h5>
+                            <ul>
+                                <li style="color: lightgray;" data-bs-toggle="tooltip" data-bs-placement="right" title="Initial release date">Release Date: 20th NOVEMBER 2024</li>
+                                <li>Duration: 2 Hours 40 Mins</li>
+                                <li>Show Time: 2:30 PM & 7:45 PM (Daily)</li>
+                            </ul>
+                        </aside>
+                    </div>
+
+                    
+
+                        <div class="col-md-8">
+                        <h3 class="text-primary mb-3">1) Brief Synopsis: WICKED: PART 1</h3>
+                        <blockquote class="blockquote border-start border-primary border-5 ps-3 fst-italic bg-light p-3 rounded">
+                            <p class="mb-0">Misunderstood because of her green skin, a young woman named Elphaba forges an unlikely but profound friendship with Glinda, a student with an unflinching desire for popularity. Following an encounter with the Wizard of Oz, their relationship soon reaches a crossroad as their lives begin to take very different paths.</p>
+                        </blockquote>
+
+                        <h3 class="mt-5 text-primary mb-3">4) The Cast</h3>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item" data-bs-toggle="tooltip" data-bs-placement="right" title="The Future Wicked Witch">CYNTHIA ERIVO - ELPHABA</li>
+                            <li class="list-group-item" data-bs-toggle="tooltip" data-bs-placement="right" title="Glinda the Good">ARIANA GRANDE - GLINDA</li>
+                        </ul>
+
+                        <h3 class="mt-5 text-primary mb-3">5) Additional Information</h3>
+                        <p>
+                            <span class="badge bg-danger me-2">RATED PG-13</span> 
+                            <span class="badge bg-info text-dark">Musical/ Action / Fantasy</span>
+                        </p>
+                        <button id="tron-msg-btn" class="btn btn-outline-primary mt-3">Wanna fly?</button>
+                    </div>
+                </section>
+            </div>
+                    
+
+
+            <div class="tab-pane fade" id="predator-details" role="tabpanel" aria-labelledby="predator-tab">
+                <section class="row">
+                    <div class="col-md-4">
+                        <img src="images/6208736824415864548.jpg" alt="WICKED: FOR GOOD Poster" class="img-fluid rounded-3 shadow-lg">
+                        <aside class="mt-4 p-3 border rounded bg-dark text-white">
+                            <h5 class="text-warning">WICKED: FOR GOOD</h5>
+                            <ul>
+                                <li>Release Date: November 20, 2025</li>
+                                <li>Duration: 2 Hour 18Mins</li>
+                                <li>Show Time: 1:00 PM & 6:15 PM (Daily)</li>
+                            </ul>
+                        </aside>
+                    </div>
+                    
+                    <div class="col-md-8">
+                        <h3 class="text-primary mb-3">1) Brief Synopsis: WICKED: FOR GOOD</h3>
+                        <blockquote class="blockquote border-start border-primary border-5 ps-3 fst-italic bg-light p-3 rounded">
+                            <p class="mb-0">Now demonized as the Wicked Witch of the West, Elphaba lives in exile in the Ozian forest, while Glinda resides at the palace in Emerald City, reveling in the perks of fame and popularity. As an angry mob rises against the Wicked Witch, she'll need to reunite with Glinda to transform herself, and all of Oz, for good.</p>
+                        </blockquote>
+
+                        <h3 class="mt-5 text-primary mb-3">4) The Cast</h3>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">CYNTHIA ERIVO - ELPHABA</li>
+                            <li class="list-group-item">ARIANA GRANDE - GLINDA</li>
+                        </ul>
+
+                        <h3 class="mt-5 text-primary mb-3">5) Additional Information</h3>
+                        <div class="alert alert-warning" role="alert">
+                            Warning: Contains extreme sadness and friendship. Recommended for wicked audiences.
+                        </div>
+                        <button id="predator-msg-btn" class="btn btn-outline-primary mt-3">Ready to be good?</button>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+
+    </main>
+<section id="menu-section" class="container my-5 py-5 border rounded-3 bg-light">
+    <h2 class="text-primary text-center mb-5">🍿 Play It! Cinema Menu</h2>
+    
+    <h3 class="text-secondary mb-3"><i class="bi bi-popcorn"></i> Popcorn</h3>
+    <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+        <div class="col">
+            <div class="card h-100 shadow">
+                <img src="images/G2vLKGdXMAEISVF.jpg" class="card-img-top" alt="Classic Popcorn">
+                <div class="card-body">
+                    <h5 class="card-title">Classic Popcorn</h5>
+                    <p class="card-text small">Our signature butter-salt flavour. Available in three sizes.</p>
+                    <p class="card-text small">RM 6 (SMALL)    ,RM 8 (MEDIUM)    ,RM 10 (LARGE)</p>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 shadow">
+                <img src="images/istockphoto-1129075054-612x612.jpg" class="card-img-top" alt="Savoury Snacks">
+                <div class="card-body">
+                    <h5 class="card-title">Nachos Grande</h5>
+                    <p class="card-text small">Crispy corn chips with melted cheese and jalapeños.</p>
+                    <p class="card-text small">RM 8</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 shadow">
+                <img src="images/JellyBelly-JellyBeans-IceCreamMix-70g.jpg" class="card-img-top" alt="Sweets and Candy">
+                <div class="card-body">
+                    <h5 class="card-title">Candy Selection</h5>
+                    <p class="card-text small">A wide range of chocolates and gummy candies.</p>
+                    <p class="card-text small">RM 6</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <h3 class="text-secondary mb-3"><i class="bi bi-cup-straw"></i> Drinks</h3>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col-md-4">
+            <div class="card h-100 shadow">
+                <img src="images/soft-drinks.jpg" class="card-img-top" alt="Soft Drinks">
+                <div class="card-body">
+                    <h5 class="card-title">Fountain Drinks</h5>
+                    <p class="card-text small">Coke, Sprite, Fanta, and Iced Lemon Tea. Free refills on large size.</p>
+                    <p class="card-text small">RM 5 (SMALL)  RM8 (LARGE)</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow">
+                <img src="images/mineral-water-1250ml-1720000250957.jpg" class="card-img-top" alt="Bottled Water">
+                <div class="card-body">
+                    <h5 class="card-title">Bottled Water</h5>
+                    <p class="card-text small">Chilled mineral water (500ml).</p>
+                    <p class="card-text small">RM 3</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</section>
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <div class="container">
+            <p>&copy; <span id="currentYear"></span> Politeknik Web Design Project | Two Movie Edition</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-primary" id="contactModalLabel">Contact Us for Show Info</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name:</label>
+                            <input type="text" class="form-control" id="name">
+                            <div class="text-danger small" id="nameError"></div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email:</label>
+                            <input type="email" class="form-control" id="email">
+                            <div class="text-danger small" id="emailError"></div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message:</label>
+                            <textarea class="form-control" id="message" rows="3"></textarea>
+                            <div class="text-danger small" id="messageError"></div>
+                        </div>
+                        
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" value="" id="consent">
+                            <label class="form-check-label" for="consent">
+                                I agree to the terms regarding ethical data use.
+                            </label>
+                            <div class="text-danger small" id="consentError"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn custom-btn w-100">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Existing JS for movie buttons
+        document.getElementById('tron-msg-btn').addEventListener('click', function() {
+            alert('Welcome to OZ!');
+        });
+        document.getElementById('predator-msg-btn').addEventListener('click', function() {
+            alert('It is for good now.');
+        });
+        
+      
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+          return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+        
+        // Initialize popovers
+        var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'))
+        var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
+          return new bootstrap.Popover(popoverTriggerEl)
+        })
+
+        // --- Feature 3 & 4: JavaScript Validation Function ---
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // Stop the form from submitting
+            
+            let isValid = true;
+            
+            // Function to reset error messages
+            function clearErrors() {
+                document.querySelectorAll('.text-danger').forEach(el => el.textContent = '');
+            }
+            
+            clearErrors();
+            
+            // 1. Get Values
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            const consentChecked = document.getElementById('consent').checked;
+            
+            // 2. Name Validation (Empty Check)
+            if (name === "") {
+                document.getElementById('nameError').textContent = "Name is required.";
+                isValid = false;
+            }
+
+            // 3. Email Validation (Empty and Format Check)
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (email === "") {
+                document.getElementById('emailError').textContent = "Email is required.";
+                isValid = false;
+            } else if (!emailPattern.test(email)) {
+                document.getElementById('emailError').textContent = "Please enter a valid email address.";
+                isValid = false;
+            }
+
+            // 4. Message Validation (Empty Check)
+            if (message === "") {
+                document.getElementById('messageError').textContent = "Message is required.";
+                isValid = false;
+            }
+            
+            // 5. Consent Check (Feature 4)
+            if (!consentChecked) {
+                document.getElementById('consentError').textContent = "You must agree to the data terms to submit.";
+                isValid = false;
+            }
+
+            // 6. Final Submission Handler
+            if (isValid) {
+                // If valid, show success message and hide modal
+                alert('Thank you, ' + name + '! Your inquiry has been submitted.');
+                
+                var modalElement = document.getElementById('contactModal');
+                var modal = bootstrap.Modal.getInstance(modalElement);
+                if (modal) {
+                    modal.hide();
+                }
+                this.reset();
+            }
+        });
+    </script>
+</body>
+</html>
